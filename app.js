@@ -294,18 +294,25 @@ function newQuiz() {
 function renderQuiz() {
   const { minListened, minQuizCorrect, quizCount } = lesson.passRule;
   const status = dayProgress(progress, lesson.day);
+  const finalDay = lesson.day === days.length;
+  const quizPassed = status.bestQuizScore >= minQuizCorrect;
   hero("통과 테스트", `듣기 ${minListened}문장 · 퀴즈 ${quizCount}문제 중 ${minQuizCorrect}문제 정답`, `DAY ${lesson.day}`);
-  if (quiz.index === quizCount || (status.passed && quiz.index === 0 && quiz.answer === null && !quiz.chips.length)) {
+  if (quiz.index === quizCount || ((status.passed || (finalDay && quizPassed)) &&
+    quiz.index === 0 && quiz.answer === null && !quiz.chips.length)) {
     const result = node("section", undefined, status.passed ? "panel celebration" : "panel");
-    result.append(node("h2", status.passed ? `Day ${lesson.day} 통과!` : "테스트 결과"));
+    const passedTitle = finalDay ? "🎉 100일의 기적 완주 축하해요!" : `Day ${lesson.day} 통과!`;
+    result.append(node("h2", status.passed ? passedTitle : "테스트 결과"));
     if (quiz.index === quizCount) result.append(node("p", `이번 점수 ${quiz.score}/${quizCount}`));
     result.append(node("p", `최고 점수 ${status.bestQuizScore}/${quizCount}`));
-    if (status.passed && days[lesson.day]) {
+    if (status.passed && finalDay) {
+      result.append(button("100일 로드맵 보기", () => navigate("roadmap"), "primary"));
+    } else if (status.passed) {
       result.append(button(`Day ${lesson.day + 1}로 이동`, () => navigate("study", lesson.day + 1), "primary"));
-    } else if (!status.passed && status.bestQuizScore >= minQuizCorrect) {
-      result.append(node("p", `퀴즈 통과! 남은 문장 ${remaining()}개만 더 들으면 Day ${lesson.day + 1}가 열려요`));
+    } else if (quizPassed) {
+      const goal = finalDay ? "100일 완주예요!" : `Day ${lesson.day + 1}가 열려요`;
+      result.append(node("p", `퀴즈 통과! 남은 문장 ${remaining()}개만 더 들으면 ${goal}`));
       result.append(button("오늘 학습으로 돌아가기", () => navigate("study"), "primary"));
-    } else if (!status.passed) {
+    } else {
       result.append(node("p", `통과하려면 듣기 ${minListened}문장과 퀴즈 ${minQuizCorrect}점이 필요해요.`));
       result.append(button("다시 풀기", () => { quiz = newQuiz(); refreshQuiz(); }, "primary"));
     }
@@ -459,7 +466,7 @@ preview.addEventListener("click", event => {
 function renderRoadmap() {
   const completed = days.filter(item => dayProgress(progress, item.day).passed).length;
   const currentDay = progress.maxUnlockedDay;
-  const header = hero("100일 로드맵", `현재 Day ${currentDay} 진행 중`);
+  const header = hero("100일 로드맵", completed === days.length ? "100일 완주!" : `현재 Day ${currentDay} 진행 중`);
   header.classList.add("roadmap-hero");
   header.append(node("strong", `${completed} / ${days.length}일 완료`), progressBar(completed, days.length, "전체 학습 진도"));
 
