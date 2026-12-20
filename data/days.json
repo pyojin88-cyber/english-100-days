@@ -2,11 +2,12 @@
   "days": [
     {
       "day": 1,
-      "title": "처음 만나 인사하기",
-      "category": "인사·일상",
+      "title": "카페에서 첫인사",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"What's your name?\" 카페에서 이름을 나누고 가볍게 인사하기",
       "ready": true,
-      "theme": "처음 만나 인사하기",
-      "subtitle": "첫 만남 인사, 이름과 출신 묻기",
+      "theme": "첫 만남 & 가벼운 인사",
+      "subtitle": "카페에서 이름을 나누고 가볍게 인사하기",
       "characters": {
         "A": {
           "id": "A",
@@ -14,7 +15,7 @@
           "role": "멧돼지",
           "avatar": "assets/boar.jpg",
           "ttsSpeaker": "Ryan",
-          "ttsInstruct": "Speak naturally in warm, clear conversational American English."
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
         },
         "B": {
           "id": "B",
@@ -22,95 +23,95 @@
           "role": "레서판다",
           "avatar": "assets/redpanda.jpg",
           "ttsSpeaker": "Serena",
-          "ttsInstruct": "Speak naturally in bright, friendly conversational American English."
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
         }
       },
       "dialogue": [
         {
           "id": "d01_s01",
           "speaker": "A",
-          "en": "Hi there! I don't think we've met.",
-          "pronunciation": "하이 데얼! 아이 돈 띵크 위브 멧.",
-          "ko": "안녕하세요! 우리 처음 뵙는 것 같아요.",
+          "en": "Hey, I'm Jake. What's your name?",
+          "pronunciation": "헤이, 암 제이크. 왓 츄얼 네임?",
+          "ko": "안녕하세요, 전 제이크예요. 이름이 뭐예요?",
           "audio": "audio/day001/d01_s01.mp3"
         },
         {
           "id": "d01_s02",
           "speaker": "B",
-          "en": "Hi! Nice to meet you. What's your name?",
-          "pronunciation": "하이! 나이스 투 밋 츄. 왓 츄얼 네임?",
-          "ko": "안녕하세요! 만나서 반가워요. 이름이 뭐예요?",
+          "en": "I'm Mia. Good to meet you.",
+          "pronunciation": "암 미아. 굿 터 미츄.",
+          "ko": "전 미아예요. 만나서 반가워요.",
           "audio": "audio/day001/d01_s02.mp3"
         },
         {
           "id": "d01_s03",
           "speaker": "A",
-          "en": "I'm Jake. What about you?",
-          "pronunciation": "아임 제이크. 왓 어바웃 츄?",
-          "ko": "전 제이크예요. 그쪽은요?",
+          "en": "What brings you here?",
+          "pronunciation": "왓 브링쥬 히어?",
+          "ko": "여긴 어쩐 일이에요?",
           "audio": "audio/day001/d01_s03.mp3"
         },
         {
           "id": "d01_s04",
           "speaker": "B",
-          "en": "I'm Mia. Where are you from?",
-          "pronunciation": "아임 미아. 웨어 아 유 프롬?",
-          "ko": "전 미아예요. 어디에서 오셨어요?",
+          "en": "Just grabbing coffee.",
+          "pronunciation": "저스 그래빈 카피.",
+          "ko": "그냥 커피 사러 왔어요.",
           "audio": "audio/day001/d01_s04.mp3"
         },
         {
           "id": "d01_s05",
           "speaker": "A",
-          "en": "I'm from Seoul. How's it going?",
-          "pronunciation": "아임 프롬 서울. 하우짓 고잉?",
-          "ko": "서울에서 왔어요. 요즘 어때요?",
+          "en": "Same here. I'm barely awake.",
+          "pronunciation": "쎄임 히어. 암 베얼리 어웨이크.",
+          "ko": "저도요. 아직 잠이 덜 깼어요.",
           "audio": "audio/day001/d01_s05.mp3"
         },
         {
           "id": "d01_s06",
           "speaker": "B",
-          "en": "Pretty good, thanks! Glad to meet you.",
-          "pronunciation": "프리티 굿, 땡스! 글래드 투 밋 츄.",
-          "ko": "아주 좋아요, 고마워요! 만나서 반가워요.",
+          "en": "I feel you. Catch you around!",
+          "pronunciation": "아이 필 유. 캐츄 어라운!",
+          "ko": "그럴 만하죠. 다음에 봐요!",
           "audio": "audio/day001/d01_s06.mp3"
         }
       ],
       "expressions": [
         {
           "id": "d01_s07",
-          "speaker": "B",
+          "speaker": "A",
           "en": "What's your name?",
           "pronunciation": "왓 츄얼 네임?",
           "ko": "이름이 뭐예요?",
           "audio": "audio/day001/d01_s07.mp3",
-          "tip": "What is your → '왓 츄얼'처럼 이어서 발음해요."
+          "tip": "처음 인사하고 이름을 물을 때 Hey, I'm …으로 자기 이름부터 말하면 자연스러워요."
         },
         {
           "id": "d01_s08",
-          "speaker": "A",
-          "en": "Nice to meet you.",
-          "pronunciation": "나이스 투 밋 츄.",
+          "speaker": "B",
+          "en": "Good to meet you.",
+          "pronunciation": "굿 터 미츄.",
           "ko": "만나서 반가워요.",
           "audio": "audio/day001/d01_s08.mp3",
-          "tip": "meet + you가 붙으면 '밋 츄'로 들려요."
+          "tip": "소개를 받고 나서 반갑다고 답할 때 써요. meet you는 ‘미츄’처럼 이어져요."
         },
         {
           "id": "d01_s09",
-          "speaker": "B",
-          "en": "Where are you from?",
-          "pronunciation": "웨어 아 유 프롬?",
-          "ko": "어디 출신이에요?",
+          "speaker": "A",
+          "en": "What brings you here?",
+          "pronunciation": "왓 브링쥬 히어?",
+          "ko": "여긴 어쩐 일이에요?",
           "audio": "audio/day001/d01_s09.mp3",
-          "tip": "상대의 고향이나 출신을 자연스럽게 물을 때 써요."
+          "tip": "같은 장소에 온 이유를 가볍게 물을 때 써요. 모임이나 행사에서도 잘 어울려요."
         },
         {
           "id": "d01_s10",
-          "speaker": "A",
-          "en": "How's it going?",
-          "pronunciation": "하우짓 고잉?",
-          "ko": "요즘 어떻게 지내요?",
+          "speaker": "B",
+          "en": "Catch you around!",
+          "pronunciation": "캐츄 어라운!",
+          "ko": "다음에 봐요!",
           "audio": "audio/day001/d01_s10.mp3",
-          "tip": "How is it → '하우짓'처럼 한 덩어리로 말해요."
+          "tip": "카페나 동네처럼 다시 마주칠 법한 곳에서 가볍게 헤어질 때 써요."
         }
       ],
       "passRule": {
@@ -124,47 +125,47 @@
           "listen": "d01_s07",
           "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
           "options": [
-            "어디 출신이에요?",
-            "이름이 뭐예요?",
-            "요즘 어떻게 지내요?",
-            "만나서 반가워요."
+            "만나서 반가워요.",
+            "여긴 어쩐 일이에요?",
+            "다음에 봐요!",
+            "이름이 뭐예요?"
           ],
           "answer": "이름이 뭐예요?"
         },
         {
           "type": "choice",
-          "listen": "d01_s10",
+          "listen": "d01_s08",
           "prompt": "들리는 영어 문장을 고르세요.",
           "options": [
-            "Nice to meet you.",
+            "What brings you here?",
+            "Catch you around!",
             "What's your name?",
-            "How's it going?",
-            "Where are you from?"
+            "Good to meet you."
           ],
-          "answer": "How's it going?"
+          "answer": "Good to meet you."
         },
         {
           "type": "choice",
-          "prompt": "어디에서 오셨어요?",
+          "prompt": "여긴 어쩐 일이에요?",
           "options": [
-            "Where are you from?",
-            "How's it going?",
-            "Nice to meet you.",
-            "What's your name?"
+            "Catch you around!",
+            "What's your name?",
+            "Good to meet you.",
+            "What brings you here?"
           ],
-          "answer": "Where are you from?"
+          "answer": "What brings you here?"
         },
         {
           "type": "order",
           "prompt": "만나서 반가워요.",
           "options": [
+            "to",
+            "Good",
             "meet",
-            "you.",
-            "Nice",
-            "to"
+            "you."
           ],
           "answer": [
-            "Nice",
+            "Good",
             "to",
             "meet",
             "you."
@@ -172,118 +173,2396 @@
         },
         {
           "type": "order",
-          "prompt": "이름이 뭐예요?",
+          "prompt": "다음에 봐요!",
           "options": [
-            "name?",
-            "What's",
-            "your"
+            "you",
+            "Catch",
+            "around!"
           ],
           "answer": [
-            "What's",
-            "your",
-            "name?"
+            "Catch",
+            "you",
+            "around!"
           ]
         }
       ]
     },
-    {"day":2,"title":"안부 묻고 답하기","category":"인사·일상","ready":false},
-    {"day":3,"title":"가족 소개하기","category":"인사·일상","ready":false},
-    {"day":4,"title":"취미 이야기하기","category":"인사·일상","ready":false},
-    {"day":5,"title":"직업과 하는 일 묻기","category":"인사·일상","ready":false},
-    {"day":6,"title":"하루 일과 설명하기","category":"인사·일상","ready":false},
-    {"day":7,"title":"주말 계획 나누기","category":"인사·일상","ready":false},
-    {"day":8,"title":"날씨로 대화 시작하기","category":"인사·일상","ready":false},
-    {"day":9,"title":"좋아하는 것 말하기","category":"인사·일상","ready":false},
-    {"day":10,"title":"연락처 주고받기","category":"인사·일상","ready":false},
-    {"day":11,"title":"카페에서 커피 주문하기","category":"카페·식당","ready":false},
-    {"day":12,"title":"음료 크기와 옵션 고르기","category":"카페·식당","ready":false},
-    {"day":13,"title":"포장 여부 말하기","category":"카페·식당","ready":false},
-    {"day":14,"title":"식당에서 자리 요청하기","category":"카페·식당","ready":false},
-    {"day":15,"title":"메뉴 추천 부탁하기","category":"카페·식당","ready":false},
-    {"day":16,"title":"못 먹는 재료 알리기","category":"카페·식당","ready":false},
-    {"day":17,"title":"주문을 변경하기","category":"카페·식당","ready":false},
-    {"day":18,"title":"계산서 요청하기","category":"카페·식당","ready":false},
-    {"day":19,"title":"따로 계산하기","category":"카페·식당","ready":false},
-    {"day":20,"title":"음식 맛 표현하기","category":"카페·식당","ready":false},
-    {"day":21,"title":"길을 물어보기","category":"길 찾기·교통","ready":false},
-    {"day":22,"title":"지도를 보며 길 안내하기","category":"길 찾기·교통","ready":false},
-    {"day":23,"title":"버스 정류장 찾기","category":"길 찾기·교통","ready":false},
-    {"day":24,"title":"지하철 갈아타기","category":"길 찾기·교통","ready":false},
-    {"day":25,"title":"교통카드 충전하기","category":"길 찾기·교통","ready":false},
-    {"day":26,"title":"택시에서 목적지 말하기","category":"길 찾기·교통","ready":false},
-    {"day":27,"title":"기차표 예매하기","category":"길 찾기·교통","ready":false},
-    {"day":28,"title":"출발과 도착 시간 확인하기","category":"길 찾기·교통","ready":false},
-    {"day":29,"title":"막차 시간 묻기","category":"길 찾기·교통","ready":false},
-    {"day":30,"title":"길을 잘못 들었을 때 말하기","category":"길 찾기·교통","ready":false},
-    {"day":31,"title":"공항에서 체크인하기","category":"여행·숙소","ready":false},
-    {"day":32,"title":"탑승구 위치 확인하기","category":"여행·숙소","ready":false},
-    {"day":33,"title":"기내에서 필요한 물건 요청하기","category":"여행·숙소","ready":false},
-    {"day":34,"title":"입국 목적 설명하기","category":"여행·숙소","ready":false},
-    {"day":35,"title":"수하물 분실 신고하기","category":"여행·숙소","ready":false},
-    {"day":36,"title":"호텔 예약 확인하기","category":"여행·숙소","ready":false},
-    {"day":37,"title":"방 시설 문의하기","category":"여행·숙소","ready":false},
-    {"day":38,"title":"객실 문제 알리기","category":"여행·숙소","ready":false},
-    {"day":39,"title":"체크아웃 시간 연장하기","category":"여행·숙소","ready":false},
-    {"day":40,"title":"관광지 추천받기","category":"여행·숙소","ready":false},
-    {"day":41,"title":"가격 물어보기","category":"쇼핑","ready":false},
-    {"day":42,"title":"다른 색상 찾기","category":"쇼핑","ready":false},
-    {"day":43,"title":"옷을 입어봐도 되는지 묻기","category":"쇼핑","ready":false},
-    {"day":44,"title":"신발 사이즈 요청하기","category":"쇼핑","ready":false},
-    {"day":45,"title":"할인 여부 확인하기","category":"쇼핑","ready":false},
-    {"day":46,"title":"선물 포장 부탁하기","category":"쇼핑","ready":false},
-    {"day":47,"title":"카드로 결제하기","category":"쇼핑","ready":false},
-    {"day":48,"title":"영수증 요청하기","category":"쇼핑","ready":false},
-    {"day":49,"title":"상품 교환하기","category":"쇼핑","ready":false},
-    {"day":50,"title":"환불 조건 확인하기","category":"쇼핑","ready":false},
-    {"day":51,"title":"첫 출근 인사하기","category":"직장","ready":false},
-    {"day":52,"title":"회의 시간 잡기","category":"직장","ready":false},
-    {"day":53,"title":"회의에서 의견 말하기","category":"직장","ready":false},
-    {"day":54,"title":"업무 진행 상황 공유하기","category":"직장","ready":false},
-    {"day":55,"title":"마감일 확인하기","category":"직장","ready":false},
-    {"day":56,"title":"자료를 보내 달라고 하기","category":"직장","ready":false},
-    {"day":57,"title":"도움 요청하기","category":"직장","ready":false},
-    {"day":58,"title":"일정 변경 알리기","category":"직장","ready":false},
-    {"day":59,"title":"전화 메시지 남기기","category":"직장","ready":false},
-    {"day":60,"title":"동료에게 감사 전하기","category":"직장","ready":false},
-    {"day":61,"title":"약속 제안하기","category":"약속·사교","ready":false},
-    {"day":62,"title":"만날 시간과 장소 정하기","category":"약속·사교","ready":false},
-    {"day":63,"title":"약속에 늦는다고 알리기","category":"약속·사교","ready":false},
-    {"day":64,"title":"정중하게 초대 거절하기","category":"약속·사교","ready":false},
-    {"day":65,"title":"친구 집에 방문하기","category":"약속·사교","ready":false},
-    {"day":66,"title":"칭찬하고 답하기","category":"약속·사교","ready":false},
-    {"day":67,"title":"상대의 근황에 반응하기","category":"약속·사교","ready":false},
-    {"day":68,"title":"취향이 다른 이유 말하기","category":"약속·사교","ready":false},
-    {"day":69,"title":"생일 축하하기","category":"약속·사교","ready":false},
-    {"day":70,"title":"대화를 마무리하며 작별하기","category":"약속·사교","ready":false},
-    {"day":71,"title":"병원 예약하기","category":"생활·건강","ready":false},
-    {"day":72,"title":"몸이 불편한 곳 설명하기","category":"생활·건강","ready":false},
-    {"day":73,"title":"약국에서 복용법 묻기","category":"생활·건강","ready":false},
-    {"day":74,"title":"운동 시설 이용 문의하기","category":"생활·건강","ready":false},
-    {"day":75,"title":"미용실 예약하기","category":"생활·건강","ready":false},
-    {"day":76,"title":"세탁물 맡기기","category":"생활·건강","ready":false},
-    {"day":77,"title":"택배 보내기","category":"생활·건강","ready":false},
-    {"day":78,"title":"분실물 센터에 문의하기","category":"생활·건강","ready":false},
-    {"day":79,"title":"집 수리 요청하기","category":"생활·건강","ready":false},
-    {"day":80,"title":"이웃에게 양해 구하기","category":"생활·건강","ready":false},
-    {"day":81,"title":"영화표 사기","category":"문화·여가","ready":false},
-    {"day":82,"title":"본 영화의 감상 나누기","category":"문화·여가","ready":false},
-    {"day":83,"title":"책과 음악 추천하기","category":"문화·여가","ready":false},
-    {"day":84,"title":"공연 예매 문의하기","category":"문화·여가","ready":false},
-    {"day":85,"title":"사진 촬영 부탁하기","category":"문화·여가","ready":false},
-    {"day":86,"title":"박물관 운영 시간 묻기","category":"문화·여가","ready":false},
-    {"day":87,"title":"여행 경험 들려주기","category":"문화·여가","ready":false},
-    {"day":88,"title":"스포츠 경기 이야기하기","category":"문화·여가","ready":false},
-    {"day":89,"title":"온라인 모임에 참여하기","category":"문화·여가","ready":false},
-    {"day":90,"title":"새로운 취미 제안하기","category":"문화·여가","ready":false},
-    {"day":91,"title":"상대 말을 다시 확인하기","category":"실전 대화","ready":false},
-    {"day":92,"title":"못 들은 말을 천천히 부탁하기","category":"실전 대화","ready":false},
-    {"day":93,"title":"예상치 못한 변경에 대응하기","category":"실전 대화","ready":false},
-    {"day":94,"title":"정중하게 불만 전달하기","category":"실전 대화","ready":false},
-    {"day":95,"title":"두 가지 옵션 비교하기","category":"실전 대화","ready":false},
-    {"day":96,"title":"경험을 시간순으로 이야기하기","category":"실전 대화","ready":false},
-    {"day":97,"title":"계획이 바뀐 이유 설명하기","category":"실전 대화","ready":false},
-    {"day":98,"title":"오해를 풀고 사과하기","category":"실전 대화","ready":false},
-    {"day":99,"title":"앞으로의 목표 말하기","category":"실전 대화","ready":false},
-    {"day":100,"title":"오랜만에 만난 친구와 대화하기","category":"실전 대화","ready":false}
+    {
+      "day": 2,
+      "title": "미국 카페에서 주문하기",
+      "category": "카페·식당",
+      "teaser": "\"Can I get an iced latte with oat milk?\" 우유와 얼음 양을 정하고 포장 주문하기",
+      "ready": true,
+      "theme": "미국 카페 실전 주문",
+      "subtitle": "우유와 얼음 양을 정하고 포장 주문하기",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d02_s01",
+          "speaker": "A",
+          "en": "Can I get an iced latte with oat milk?",
+          "pronunciation": "캐나이 겟 언 아이스트 라떼 위도웃 밀크?",
+          "ko": "오트밀크로 아이스 라테 한 잔 주세요.",
+          "audio": "audio/day002/d02_s01.mp3"
+        },
+        {
+          "id": "d02_s02",
+          "speaker": "B",
+          "en": "Sure thing. What size?",
+          "pronunciation": "슈얼 띵. 왓 싸이즈?",
+          "ko": "네, 그럼요. 어떤 사이즈로 드릴까요?",
+          "audio": "audio/day002/d02_s02.mp3"
+        },
+        {
+          "id": "d02_s03",
+          "speaker": "A",
+          "en": "Make it a large. Less ice, please.",
+          "pronunciation": "메이키러 라지. 레싸이스, 플리즈.",
+          "ko": "라지로 할게요. 얼음은 적게요.",
+          "audio": "audio/day002/d02_s03.mp3"
+        },
+        {
+          "id": "d02_s04",
+          "speaker": "B",
+          "en": "For here or to go?",
+          "pronunciation": "퍼 히어 얼 터 고우?",
+          "ko": "드시고 가세요, 가져가세요?",
+          "audio": "audio/day002/d02_s04.mp3"
+        },
+        {
+          "id": "d02_s05",
+          "speaker": "A",
+          "en": "To go. Can I grab a sleeve?",
+          "pronunciation": "터 고우. 캐나이 그래버 슬리브?",
+          "ko": "가져갈게요. 컵 홀더도 하나 받을 수 있을까요?",
+          "audio": "audio/day002/d02_s05.mp3"
+        },
+        {
+          "id": "d02_s06",
+          "speaker": "B",
+          "en": "You got it. It'll be right out.",
+          "pronunciation": "유 가릿. 이럴 비 라이 라웃.",
+          "ko": "네, 바로 나올 거예요.",
+          "audio": "audio/day002/d02_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d02_s07",
+          "speaker": "A",
+          "en": "Can I get an iced latte with oat milk?",
+          "pronunciation": "캐나이 겟 언 아이스트 라떼 위도웃 밀크?",
+          "ko": "오트밀크로 아이스 라테 한 잔 주세요.",
+          "audio": "audio/day002/d02_s07.mp3",
+          "tip": "Can I get …? 뒤에 메뉴와 원하는 옵션을 붙이면 돼요. with oat milk는 우유 선택이에요."
+        },
+        {
+          "id": "d02_s08",
+          "speaker": "A",
+          "en": "Make it a large. Less ice, please.",
+          "pronunciation": "메이키러 라지. 레싸이스, 플리즈.",
+          "ko": "라지로 할게요. 얼음은 적게요.",
+          "audio": "audio/day002/d02_s08.mp3",
+          "tip": "Make it a large로 사이즈를 정하고 Less ice, please로 얼음 양을 덧붙여요."
+        },
+        {
+          "id": "d02_s09",
+          "speaker": "B",
+          "en": "For here or to go?",
+          "pronunciation": "퍼 히어 얼 터 고우?",
+          "ko": "드시고 가세요, 가져가세요?",
+          "audio": "audio/day002/d02_s09.mp3",
+          "tip": "직원이 빠르게 자주 묻는 말이에요. To go, please만으로도 답할 수 있어요."
+        },
+        {
+          "id": "d02_s10",
+          "speaker": "A",
+          "en": "Can I grab a sleeve?",
+          "pronunciation": "캐나이 그래버 슬리브?",
+          "ko": "컵 홀더 하나 받을 수 있을까요?",
+          "audio": "audio/day002/d02_s10.mp3",
+          "tip": "컵에 끼우는 종이 홀더는 sleeve예요. Can I grab …?은 작은 물건을 요청할 때도 자연스러워요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d02_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "드시고 가세요, 가져가세요?",
+            "컵 홀더 하나 받을 수 있을까요?",
+            "오트밀크로 아이스 라테 한 잔 주세요.",
+            "라지로 할게요. 얼음은 적게요."
+          ],
+          "answer": "오트밀크로 아이스 라테 한 잔 주세요."
+        },
+        {
+          "type": "choice",
+          "listen": "d02_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "Can I grab a sleeve?",
+            "Can I get an iced latte with oat milk?",
+            "Make it a large. Less ice, please.",
+            "For here or to go?"
+          ],
+          "answer": "Make it a large. Less ice, please."
+        },
+        {
+          "type": "choice",
+          "prompt": "드시고 가세요, 가져가세요?",
+          "options": [
+            "Can I get an iced latte with oat milk?",
+            "Make it a large. Less ice, please.",
+            "For here or to go?",
+            "Can I grab a sleeve?"
+          ],
+          "answer": "For here or to go?"
+        },
+        {
+          "type": "order",
+          "prompt": "드시고 가세요, 가져가세요?",
+          "options": [
+            "to",
+            "For",
+            "here",
+            "or",
+            "go?"
+          ],
+          "answer": [
+            "For",
+            "here",
+            "or",
+            "to",
+            "go?"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "컵 홀더 하나 받을 수 있을까요?",
+          "options": [
+            "I",
+            "a",
+            "sleeve?",
+            "Can",
+            "grab"
+          ],
+          "answer": [
+            "Can",
+            "I",
+            "grab",
+            "a",
+            "sleeve?"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "오랜만에 근황 묻기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"How've you been?\" 오랜만에 만난 친구와 안부를 나누고 연락하기",
+      "ready": true,
+      "theme": "오랜만에 안부 & 근황 토크",
+      "subtitle": "오랜만에 만난 친구와 안부를 나누고 연락하기",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d03_s01",
+          "speaker": "A",
+          "en": "Long time no see! How've you been?",
+          "pronunciation": "롱 타임 노 씨! 하우뷰 빈?",
+          "ko": "오랜만이야! 어떻게 지냈어?",
+          "audio": "audio/day003/d03_s01.mp3"
+        },
+        {
+          "id": "d03_s02",
+          "speaker": "B",
+          "en": "Can't complain. Been super busy lately.",
+          "pronunciation": "캔 컴플레인. 빈 수퍼 비지 레이틀리.",
+          "ko": "뭐, 괜찮아. 요즘 엄청 바빴어.",
+          "audio": "audio/day003/d03_s02.mp3"
+        },
+        {
+          "id": "d03_s03",
+          "speaker": "A",
+          "en": "What've you been up to?",
+          "pronunciation": "워러뷰 비넙 투?",
+          "ko": "요즘 뭐 하고 지냈어?",
+          "audio": "audio/day003/d03_s03.mp3"
+        },
+        {
+          "id": "d03_s04",
+          "speaker": "B",
+          "en": "Same old, same old. Just swamped at work.",
+          "pronunciation": "쎄이몰, 쎄이몰. 저스 스왐프댓 워크.",
+          "ko": "늘 똑같지. 일에 좀 치였어.",
+          "audio": "audio/day003/d03_s04.mp3"
+        },
+        {
+          "id": "d03_s05",
+          "speaker": "A",
+          "en": "Hang in there! We gotta catch up soon.",
+          "pronunciation": "행 인 데어! 위 가러 캐첩 순.",
+          "ko": "힘내! 조만간 만나서 얘기 좀 하자.",
+          "audio": "audio/day003/d03_s05.mp3"
+        },
+        {
+          "id": "d03_s06",
+          "speaker": "B",
+          "en": "For sure. I'll text you this weekend.",
+          "pronunciation": "퍼 슈얼. 알 텍스츄 디스 위켄드.",
+          "ko": "좋지. 이번 주말에 문자할게.",
+          "audio": "audio/day003/d03_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d03_s07",
+          "speaker": "A",
+          "en": "How've you been?",
+          "pronunciation": "하우뷰 빈?",
+          "ko": "어떻게 지냈어?",
+          "audio": "audio/day003/d03_s07.mp3",
+          "tip": "한동안 못 본 사람에게 안부를 물어요. How've you been?에선 못 본 동안 어떻게 지냈는지를 묻는 느낌이에요."
+        },
+        {
+          "id": "d03_s08",
+          "speaker": "B",
+          "en": "Can't complain.",
+          "pronunciation": "캔 컴플레인.",
+          "ko": "뭐, 괜찮아.",
+          "audio": "audio/day003/d03_s08.mp3",
+          "tip": "Can't complain은 근황이 무난할 때 쓰는 담담한 답이에요. 뒤에 요즘 상황을 한마디 붙여 보세요."
+        },
+        {
+          "id": "d03_s09",
+          "speaker": "A",
+          "en": "What've you been up to?",
+          "pronunciation": "워러뷰 비넙 투?",
+          "ko": "요즘 뭐 하고 지냈어?",
+          "audio": "audio/day003/d03_s09.mp3",
+          "tip": "일이나 취미 등 요즘 뭘 하며 지내는지 두루 물을 때 써요."
+        },
+        {
+          "id": "d03_s10",
+          "speaker": "A",
+          "en": "We gotta catch up soon.",
+          "pronunciation": "위 가러 캐첩 순.",
+          "ko": "조만간 만나서 얘기 좀 하자.",
+          "audio": "audio/day003/d03_s10.mp3",
+          "tip": "catch up은 서로 못 나눈 근황을 얘기한다는 뜻이에요. gotta는 일상 대화에서 ‘가러’처럼 들려요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d03_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "조만간 만나서 얘기 좀 하자.",
+            "어떻게 지냈어?",
+            "뭐, 괜찮아.",
+            "요즘 뭐 하고 지냈어?"
+          ],
+          "answer": "어떻게 지냈어?"
+        },
+        {
+          "type": "choice",
+          "listen": "d03_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "How've you been?",
+            "Can't complain.",
+            "What've you been up to?",
+            "We gotta catch up soon."
+          ],
+          "answer": "Can't complain."
+        },
+        {
+          "type": "choice",
+          "prompt": "요즘 뭐 하고 지냈어?",
+          "options": [
+            "Can't complain.",
+            "What've you been up to?",
+            "We gotta catch up soon.",
+            "How've you been?"
+          ],
+          "answer": "What've you been up to?"
+        },
+        {
+          "type": "order",
+          "prompt": "뭐, 괜찮아.",
+          "options": [
+            "complain.",
+            "Can't"
+          ],
+          "answer": [
+            "Can't",
+            "complain."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "요즘 뭐 하고 지냈어?",
+          "options": [
+            "been",
+            "to?",
+            "you",
+            "What've",
+            "up"
+          ],
+          "answer": [
+            "What've",
+            "you",
+            "been",
+            "up",
+            "to?"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "저녁 약속 잡기",
+      "category": "약속·일상",
+      "teaser": "\"Are you free sometime this week?\" 이번 주 가능한 날을 묻고 저녁 약속 잡기",
+      "ready": true,
+      "theme": "약속 잡기 & 시간 조율",
+      "subtitle": "이번 주 가능한 날을 묻고 저녁 약속 잡기",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d04_s01",
+          "speaker": "A",
+          "en": "Are you free sometime this week?",
+          "pronunciation": "얼 유 프리 썸타임 디스 윅?",
+          "ko": "이번 주에 시간 되는 날 있어?",
+          "audio": "audio/day004/d04_s01.mp3"
+        },
+        {
+          "id": "d04_s02",
+          "speaker": "B",
+          "en": "I'm pretty open on Thursday.",
+          "pronunciation": "암 프리디 오우퍼넌 썰즈데이.",
+          "ko": "목요일엔 시간 꽤 넉넉해.",
+          "audio": "audio/day004/d04_s02.mp3"
+        },
+        {
+          "id": "d04_s03",
+          "speaker": "A",
+          "en": "Wanna grab dinner around seven?",
+          "pronunciation": "워너 그래브 디너라운 세븐?",
+          "ko": "일곱 시쯤 저녁 먹을래?",
+          "audio": "audio/day004/d04_s03.mp3"
+        },
+        {
+          "id": "d04_s04",
+          "speaker": "B",
+          "en": "Sounds like a plan! Where should we go?",
+          "pronunciation": "사운즈 라이커 플랜! 웨어 슈드 위 고우?",
+          "ko": "좋아! 어디 갈까?",
+          "audio": "audio/day004/d04_s04.mp3"
+        },
+        {
+          "id": "d04_s05",
+          "speaker": "A",
+          "en": "I'm down for whatever. Mexican?",
+          "pronunciation": "암 다운 퍼 워레버. 멕시컨?",
+          "ko": "난 뭐든 좋아. 멕시코 음식 어때?",
+          "audio": "audio/day004/d04_s05.mp3"
+        },
+        {
+          "id": "d04_s06",
+          "speaker": "B",
+          "en": "Count me in. See you then!",
+          "pronunciation": "카운 미 인. 씨 유 덴!",
+          "ko": "나도 좋아. 그때 봐!",
+          "audio": "audio/day004/d04_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d04_s07",
+          "speaker": "A",
+          "en": "Are you free sometime this week?",
+          "pronunciation": "얼 유 프리 썸타임 디스 윅?",
+          "ko": "이번 주에 시간 되는 날 있어?",
+          "audio": "audio/day004/d04_s07.mp3",
+          "tip": "sometime this week으로 기간만 제시하면 상대가 편한 날을 고를 수 있어요."
+        },
+        {
+          "id": "d04_s08",
+          "speaker": "B",
+          "en": "I'm pretty open on Thursday.",
+          "pronunciation": "암 프리디 오우퍼넌 썰즈데이.",
+          "ko": "목요일엔 시간 꽤 넉넉해.",
+          "audio": "audio/day004/d04_s08.mp3",
+          "tip": "My schedule is pretty open도 가능해요. 날짜를 붙이면 시간 조율이 쉬워져요."
+        },
+        {
+          "id": "d04_s09",
+          "speaker": "A",
+          "en": "Wanna grab dinner around seven?",
+          "pronunciation": "워너 그래브 디너라운 세븐?",
+          "ko": "일곱 시쯤 저녁 먹을래?",
+          "audio": "audio/day004/d04_s09.mp3",
+          "tip": "Wanna grab …?은 친구끼리 식사나 커피를 가볍게 제안할 때 좋아요. around seven은 일곱 시쯤이에요."
+        },
+        {
+          "id": "d04_s10",
+          "speaker": "A",
+          "en": "I'm down for whatever.",
+          "pronunciation": "암 다운 퍼 워레버.",
+          "ko": "난 뭐든 좋아.",
+          "audio": "audio/day004/d04_s10.mp3",
+          "tip": "어느 쪽이든 좋을 때 쓰는 말이에요. 제안에 바로 동의할 땐 I'm down만 말해도 돼요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d04_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "이번 주에 시간 되는 날 있어?",
+            "목요일엔 시간 꽤 넉넉해.",
+            "일곱 시쯤 저녁 먹을래?",
+            "난 뭐든 좋아."
+          ],
+          "answer": "이번 주에 시간 되는 날 있어?"
+        },
+        {
+          "type": "choice",
+          "listen": "d04_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "I'm pretty open on Thursday.",
+            "Wanna grab dinner around seven?",
+            "I'm down for whatever.",
+            "Are you free sometime this week?"
+          ],
+          "answer": "I'm pretty open on Thursday."
+        },
+        {
+          "type": "choice",
+          "prompt": "일곱 시쯤 저녁 먹을래?",
+          "options": [
+            "Wanna grab dinner around seven?",
+            "I'm down for whatever.",
+            "Are you free sometime this week?",
+            "I'm pretty open on Thursday."
+          ],
+          "answer": "Wanna grab dinner around seven?"
+        },
+        {
+          "type": "order",
+          "prompt": "난 뭐든 좋아.",
+          "options": [
+            "for",
+            "whatever.",
+            "down",
+            "I'm"
+          ],
+          "answer": [
+            "I'm",
+            "down",
+            "for",
+            "whatever."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "이번 주에 시간 되는 날 있어?",
+          "options": [
+            "this",
+            "Are",
+            "you",
+            "week?",
+            "sometime",
+            "free"
+          ],
+          "answer": [
+            "Are",
+            "you",
+            "free",
+            "sometime",
+            "this",
+            "week?"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "식당 주문과 더치페이",
+      "category": "카페·식당",
+      "teaser": "\"Table for two, please.\" 입장부터 주문, 계산, 친구에게 송금하기",
+      "ready": true,
+      "theme": "식당 주문 & 더치페이",
+      "subtitle": "입장부터 주문, 계산, 친구에게 송금하기",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d05_s01",
+          "speaker": "A",
+          "en": "Table for two, please.",
+          "pronunciation": "테이블 퍼 투, 플리즈.",
+          "ko": "두 명 자리 부탁드려요.",
+          "audio": "audio/day005/d05_s01.mp3"
+        },
+        {
+          "id": "d05_s02",
+          "speaker": "B",
+          "en": "What's good here? Any recommendations?",
+          "pronunciation": "왓츠 굿 히어? 애니 레커먼데이션즈?",
+          "ko": "여기 뭐가 맛있어? 추천할 거 있어?",
+          "audio": "audio/day005/d05_s02.mp3"
+        },
+        {
+          "id": "d05_s03",
+          "speaker": "A",
+          "en": "I'll have the burger, no onions.",
+          "pronunciation": "알 해브 더 버거, 노 어니언즈.",
+          "ko": "버거로 할게요. 양파는 빼 주세요.",
+          "audio": "audio/day005/d05_s03.mp3"
+        },
+        {
+          "id": "d05_s04",
+          "speaker": "B",
+          "en": "Can we get a side of fries to share?",
+          "pronunciation": "캔 위 게러 사이더 프라이즈 터 셰어?",
+          "ko": "같이 먹게 감자튀김 하나 추가해도 될까요?",
+          "audio": "audio/day005/d05_s04.mp3"
+        },
+        {
+          "id": "d05_s05",
+          "speaker": "A",
+          "en": "Everything's amazing. Can we get the check?",
+          "pronunciation": "에브리띵저메이징. 캔 위 겟 더 첵?",
+          "ko": "다 너무 맛있었어요. 계산서 주실래요?",
+          "audio": "audio/day005/d05_s05.mp3"
+        },
+        {
+          "id": "d05_s06",
+          "speaker": "B",
+          "en": "Let's split it. I'll Venmo you.",
+          "pronunciation": "렛츠 스플리릿. 알 벤모우 유.",
+          "ko": "반씩 내자. 내 몫은 벤모로 보낼게.",
+          "audio": "audio/day005/d05_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d05_s07",
+          "speaker": "A",
+          "en": "Table for two, please.",
+          "pronunciation": "테이블 퍼 투, 플리즈.",
+          "ko": "두 명 자리 부탁드려요.",
+          "audio": "audio/day005/d05_s07.mp3",
+          "tip": "입구에서 인원수를 알려 줄 때 Table for …로 바로 말하면 돼요."
+        },
+        {
+          "id": "d05_s08",
+          "speaker": "B",
+          "en": "What's good here? Any recommendations?",
+          "pronunciation": "왓츠 굿 히어? 애니 레커먼데이션즈?",
+          "ko": "여기 뭐가 맛있어? 추천할 거 있어?",
+          "audio": "audio/day005/d05_s08.mp3",
+          "tip": "친구나 서버에게 식당에서 인기 있는 메뉴를 편하게 물을 때 써요."
+        },
+        {
+          "id": "d05_s09",
+          "speaker": "B",
+          "en": "Can we get a side of fries to share?",
+          "pronunciation": "캔 위 게러 사이더 프라이즈 터 셰어?",
+          "ko": "같이 먹게 감자튀김 하나 추가해도 될까요?",
+          "audio": "audio/day005/d05_s09.mp3",
+          "tip": "a side of fries는 곁들임 감자튀김 한 접시예요. to share를 붙이면 나눠 먹는다는 뜻이에요."
+        },
+        {
+          "id": "d05_s10",
+          "speaker": "B",
+          "en": "Let's split it. I'll Venmo you.",
+          "pronunciation": "렛츠 스플리릿. 알 벤모우 유.",
+          "ko": "반씩 내자. 내 몫은 벤모로 보낼게.",
+          "audio": "audio/day005/d05_s10.mp3",
+          "tip": "한 사람이 먼저 결제하고 송금할 때 I'll Venmo you라고 해요. split it은 비용을 나누자는 말이에요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d05_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "여기 뭐가 맛있어? 추천할 거 있어?",
+            "같이 먹게 감자튀김 하나 추가해도 될까요?",
+            "반씩 내자. 내 몫은 벤모로 보낼게.",
+            "두 명 자리 부탁드려요."
+          ],
+          "answer": "두 명 자리 부탁드려요."
+        },
+        {
+          "type": "choice",
+          "listen": "d05_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "Can we get a side of fries to share?",
+            "Let's split it. I'll Venmo you.",
+            "Table for two, please.",
+            "What's good here? Any recommendations?"
+          ],
+          "answer": "What's good here? Any recommendations?"
+        },
+        {
+          "type": "choice",
+          "prompt": "같이 먹게 감자튀김 하나 추가해도 될까요?",
+          "options": [
+            "Let's split it. I'll Venmo you.",
+            "Table for two, please.",
+            "What's good here? Any recommendations?",
+            "Can we get a side of fries to share?"
+          ],
+          "answer": "Can we get a side of fries to share?"
+        },
+        {
+          "type": "order",
+          "prompt": "두 명 자리 부탁드려요.",
+          "options": [
+            "please.",
+            "two,",
+            "for",
+            "Table"
+          ],
+          "answer": [
+            "Table",
+            "for",
+            "two,",
+            "please."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "같이 먹게 감자튀김 하나 추가해도 될까요?",
+          "options": [
+            "fries",
+            "get",
+            "of",
+            "Can",
+            "share?",
+            "a",
+            "we",
+            "side",
+            "to"
+          ],
+          "answer": [
+            "Can",
+            "we",
+            "get",
+            "a",
+            "side",
+            "of",
+            "fries",
+            "to",
+            "share?"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "부탁하고 정중하게 거절하기",
+      "category": "약속·일상",
+      "teaser": "\"Hey, could you do me a quick favor?\" 가방 맡기기, 커피 제안, 먼저 가야 할 때의 답변",
+      "ready": true,
+      "theme": "가벼운 부탁 & 쿨한 거절",
+      "subtitle": "가방 맡기기, 커피 제안, 먼저 가야 할 때의 답변",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d06_s01",
+          "speaker": "A",
+          "en": "Hey, could you do me a quick favor?",
+          "pronunciation": "헤이, 쿠쥬 두 미 어 퀵 페이버?",
+          "ko": "저기, 잠깐 부탁 하나 해도 돼?",
+          "audio": "audio/day006/d06_s01.mp3"
+        },
+        {
+          "id": "d06_s02",
+          "speaker": "B",
+          "en": "Yeah, what's up?",
+          "pronunciation": "예, 왓썹?",
+          "ko": "응, 뭔데?",
+          "audio": "audio/day006/d06_s02.mp3"
+        },
+        {
+          "id": "d06_s03",
+          "speaker": "A",
+          "en": "Mind watching my bag for a sec?",
+          "pronunciation": "마인드 와칭 마이 백 포러 쎅?",
+          "ko": "내 가방 잠깐 봐줄래?",
+          "audio": "audio/day006/d06_s03.mp3"
+        },
+        {
+          "id": "d06_s04",
+          "speaker": "B",
+          "en": "Not at all. Take your time. Wanna grab coffee after?",
+          "pronunciation": "나러롤. 테이큐어 타임. 워너 그래브 카피 애프터?",
+          "ko": "물론이지. 천천히 해. 이따 커피 마실래?",
+          "audio": "audio/day006/d06_s04.mp3"
+        },
+        {
+          "id": "d06_s05",
+          "speaker": "A",
+          "en": "Sorry, I gotta run. Maybe next time?",
+          "pronunciation": "싸리, 아이 가러 런. 메이비 넥스 타임?",
+          "ko": "미안, 나 가봐야 해. 다음에 어때?",
+          "audio": "audio/day006/d06_s05.mp3"
+        },
+        {
+          "id": "d06_s06",
+          "speaker": "B",
+          "en": "No worries at all. Totally get it.",
+          "pronunciation": "노 워리즈 어롤. 토울리 게릿.",
+          "ko": "괜찮아. 완전 이해해.",
+          "audio": "audio/day006/d06_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d06_s07",
+          "speaker": "A",
+          "en": "Hey, could you do me a quick favor?",
+          "pronunciation": "헤이, 쿠쥬 두 미 어 퀵 페이버?",
+          "ko": "저기, 잠깐 부탁 하나 해도 돼?",
+          "audio": "audio/day006/d06_s07.mp3",
+          "tip": "부탁 내용을 말하기 전에 상대가 들을 여유가 있는지 가볍게 확인해요."
+        },
+        {
+          "id": "d06_s08",
+          "speaker": "A",
+          "en": "Mind watching my bag for a sec?",
+          "pronunciation": "마인드 와칭 마이 백 포러 쎅?",
+          "ko": "내 가방 잠깐 봐줄래?",
+          "audio": "audio/day006/d06_s08.mp3",
+          "tip": "Mind …?는 괜찮냐고 묻는 부탁이에요. Not at all이라고 답하면 기꺼이 해 주겠다는 뜻이에요."
+        },
+        {
+          "id": "d06_s09",
+          "speaker": "A",
+          "en": "I gotta run. Maybe next time?",
+          "pronunciation": "아이 가러 런. 메이비 넥스 타임?",
+          "ko": "나 가봐야 해. 다음에 어때?",
+          "audio": "audio/day006/d06_s09.mp3",
+          "tip": "I gotta run은 자리를 떠야 할 때 쓰는 말이에요. Maybe next time?으로 다음 기회를 열어 둬요."
+        },
+        {
+          "id": "d06_s10",
+          "speaker": "B",
+          "en": "No worries at all.",
+          "pronunciation": "노 워리즈 어롤.",
+          "ko": "괜찮아.",
+          "audio": "audio/day006/d06_s10.mp3",
+          "tip": "No worries만으로도 편하게 받아줄 수 있어요. Totally get it으로 상대 사정에 공감할 수 있어요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d06_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "나 가봐야 해. 다음에 어때?",
+            "괜찮아.",
+            "저기, 잠깐 부탁 하나 해도 돼?",
+            "내 가방 잠깐 봐줄래?"
+          ],
+          "answer": "저기, 잠깐 부탁 하나 해도 돼?"
+        },
+        {
+          "type": "choice",
+          "listen": "d06_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "No worries at all.",
+            "Hey, could you do me a quick favor?",
+            "Mind watching my bag for a sec?",
+            "I gotta run. Maybe next time?"
+          ],
+          "answer": "Mind watching my bag for a sec?"
+        },
+        {
+          "type": "choice",
+          "prompt": "나 가봐야 해. 다음에 어때?",
+          "options": [
+            "Hey, could you do me a quick favor?",
+            "Mind watching my bag for a sec?",
+            "I gotta run. Maybe next time?",
+            "No worries at all."
+          ],
+          "answer": "I gotta run. Maybe next time?"
+        },
+        {
+          "type": "order",
+          "prompt": "내 가방 잠깐 봐줄래?",
+          "options": [
+            "sec?",
+            "my",
+            "watching",
+            "a",
+            "Mind",
+            "for",
+            "bag"
+          ],
+          "answer": [
+            "Mind",
+            "watching",
+            "my",
+            "bag",
+            "for",
+            "a",
+            "sec?"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "괜찮아.",
+          "options": [
+            "worries",
+            "all.",
+            "No",
+            "at"
+          ],
+          "answer": [
+            "No",
+            "worries",
+            "at",
+            "all."
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "옷 사이즈와 할인 묻기",
+      "category": "쇼핑·이동",
+      "teaser": "\"Just looking around, thanks!\" 매장 응대, 사이즈 확인, 시착과 구매 결정",
+      "ready": true,
+      "theme": "쇼핑 & 사이즈·할인 묻기",
+      "subtitle": "매장 응대, 사이즈 확인, 시착과 구매 결정",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d07_s01",
+          "speaker": "A",
+          "en": "Just looking around, thanks!",
+          "pronunciation": "저스 루킹 어라운, 땡스!",
+          "ko": "그냥 둘러보는 중이에요, 고마워요!",
+          "audio": "audio/day007/d07_s01.mp3"
+        },
+        {
+          "id": "d07_s02",
+          "speaker": "A",
+          "en": "Do you have this in a medium?",
+          "pronunciation": "쥬 해브 디씬 어 미디엄?",
+          "ko": "이거 미디엄 사이즈 있나요?",
+          "audio": "audio/day007/d07_s02.mp3"
+        },
+        {
+          "id": "d07_s03",
+          "speaker": "A",
+          "en": "Where's the fitting room?",
+          "pronunciation": "웨어즈 더 피딩 룸?",
+          "ko": "탈의실 어디예요?",
+          "audio": "audio/day007/d07_s03.mp3"
+        },
+        {
+          "id": "d07_s04",
+          "speaker": "A",
+          "en": "How does this look on me?",
+          "pronunciation": "하우 더즈 디스 루칸 미?",
+          "ko": "이거 나한테 어때?",
+          "audio": "audio/day007/d07_s04.mp3"
+        },
+        {
+          "id": "d07_s05",
+          "speaker": "A",
+          "en": "It's a bit tight. I'll pass on this one.",
+          "pronunciation": "잇써 빗 타잇. 알 패썬 디스 원.",
+          "ko": "좀 끼네요. 이건 안 살게요.",
+          "audio": "audio/day007/d07_s05.mp3"
+        },
+        {
+          "id": "d07_s06",
+          "speaker": "A",
+          "en": "I'll take it. Is this on sale?",
+          "pronunciation": "알 테이킷. 이즈 디썬 쎄일?",
+          "ko": "이걸로 할게요. 이거 할인 중인가요?",
+          "audio": "audio/day007/d07_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d07_s07",
+          "speaker": "A",
+          "en": "Just looking around, thanks!",
+          "pronunciation": "저스 루킹 어라운, 땡스!",
+          "ko": "그냥 둘러보는 중이에요, 고마워요!",
+          "audio": "audio/day007/d07_s07.mp3",
+          "tip": "직원이 도움을 제안했을 때 아직 구경 중이라고 부드럽게 답하는 말이에요."
+        },
+        {
+          "id": "d07_s08",
+          "speaker": "A",
+          "en": "Do you have this in a medium?",
+          "pronunciation": "쥬 해브 디씬 어 미디엄?",
+          "ko": "이거 미디엄 사이즈 있나요?",
+          "audio": "audio/day007/d07_s08.mp3",
+          "tip": "옷을 가리키면서 in a medium 자리에 in a small처럼 원하는 사이즈를 넣어요."
+        },
+        {
+          "id": "d07_s09",
+          "speaker": "A",
+          "en": "I'll pass on this one.",
+          "pronunciation": "알 패썬 디스 원.",
+          "ko": "이건 안 살게요.",
+          "audio": "audio/day007/d07_s09.mp3",
+          "tip": "I'll pass on this one은 정중하게 구매를 넘길 때 편해요. this one은 방금 입어 본 옷을 가리켜요."
+        },
+        {
+          "id": "d07_s10",
+          "speaker": "A",
+          "en": "I'll take it. Is this on sale?",
+          "pronunciation": "알 테이킷. 이즈 디썬 쎄일?",
+          "ko": "이걸로 할게요. 이거 할인 중인가요?",
+          "audio": "audio/day007/d07_s10.mp3",
+          "tip": "다른 상품으로 결정하면 I'll take it이라고 말해요. on sale은 여기서 할인 중이라는 뜻이에요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d07_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "이걸로 할게요. 이거 할인 중인가요?",
+            "그냥 둘러보는 중이에요, 고마워요!",
+            "이거 미디엄 사이즈 있나요?",
+            "이건 안 살게요."
+          ],
+          "answer": "그냥 둘러보는 중이에요, 고마워요!"
+        },
+        {
+          "type": "choice",
+          "listen": "d07_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "Just looking around, thanks!",
+            "Do you have this in a medium?",
+            "I'll pass on this one.",
+            "I'll take it. Is this on sale?"
+          ],
+          "answer": "Do you have this in a medium?"
+        },
+        {
+          "type": "choice",
+          "prompt": "이건 안 살게요.",
+          "options": [
+            "Do you have this in a medium?",
+            "I'll pass on this one.",
+            "I'll take it. Is this on sale?",
+            "Just looking around, thanks!"
+          ],
+          "answer": "I'll pass on this one."
+        },
+        {
+          "type": "order",
+          "prompt": "이건 안 살게요.",
+          "options": [
+            "this",
+            "on",
+            "pass",
+            "I'll",
+            "one."
+          ],
+          "answer": [
+            "I'll",
+            "pass",
+            "on",
+            "this",
+            "one."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "이거 미디엄 사이즈 있나요?",
+          "options": [
+            "this",
+            "have",
+            "in",
+            "a",
+            "you",
+            "medium?",
+            "Do"
+          ],
+          "answer": [
+            "Do",
+            "you",
+            "have",
+            "this",
+            "in",
+            "a",
+            "medium?"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "지하철 길 찾기와 우버 하차",
+      "category": "쇼핑·이동",
+      "teaser": "\"How do I get to the subway?\" 지하철까지 걷는 길을 묻고 우버에서 하차하기",
+      "ready": true,
+      "theme": "길 묻기 & 우버 탈 때",
+      "subtitle": "지하철까지 걷는 길을 묻고 우버에서 하차하기",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d08_s01",
+          "speaker": "A",
+          "en": "Excuse me, how do I get to the subway?",
+          "pronunciation": "익스큐즈 미, 하우 더 아이 겟 터 더 썹웨이?",
+          "ko": "실례합니다, 지하철역에 어떻게 가요?",
+          "audio": "audio/day008/d08_s01.mp3"
+        },
+        {
+          "id": "d08_s02",
+          "speaker": "B",
+          "en": "Just go straight and take a left.",
+          "pronunciation": "저스 고우 스트레이튼 테이커 레프트.",
+          "ko": "쭉 가서 왼쪽으로 도세요.",
+          "audio": "audio/day008/d08_s02.mp3"
+        },
+        {
+          "id": "d08_s03",
+          "speaker": "A",
+          "en": "Is it within walking distance?",
+          "pronunciation": "이짓 위딘 워킹 디스턴스?",
+          "ko": "걸어갈 만한 거리인가요?",
+          "audio": "audio/day008/d08_s03.mp3"
+        },
+        {
+          "id": "d08_s04",
+          "speaker": "B",
+          "en": "Yeah, it's like five minutes away.",
+          "pronunciation": "예, 잇츠 라이크 파이브 미닛써웨이.",
+          "ko": "네, 한 5분이면 가요.",
+          "audio": "audio/day008/d08_s04.mp3"
+        },
+        {
+          "id": "d08_s05",
+          "speaker": "A",
+          "en": "Could you drop me off right here?",
+          "pronunciation": "쿠쥬 드랍 미 아프 라잇 히어?",
+          "ko": "바로 여기서 내려 주실래요?",
+          "audio": "audio/day008/d08_s05.mp3"
+        },
+        {
+          "id": "d08_s06",
+          "speaker": "A",
+          "en": "Appreciate it! Have a good one.",
+          "pronunciation": "어프리시에이딧! 해버 굿 원.",
+          "ko": "감사해요! 좋은 하루 보내세요.",
+          "audio": "audio/day008/d08_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d08_s07",
+          "speaker": "A",
+          "en": "How do I get to the subway?",
+          "pronunciation": "하우 더 아이 겟 터 더 썹웨이?",
+          "ko": "지하철역에 어떻게 가요?",
+          "audio": "audio/day008/d08_s07.mp3",
+          "tip": "Excuse me로 말을 걸고 How do I get to …? 뒤에 목적지를 붙여요."
+        },
+        {
+          "id": "d08_s08",
+          "speaker": "B",
+          "en": "Just go straight and take a left.",
+          "pronunciation": "저스 고우 스트레이튼 테이커 레프트.",
+          "ko": "쭉 가서 왼쪽으로 도세요.",
+          "audio": "audio/day008/d08_s08.mp3",
+          "tip": "take a left는 turn left와 같은 뜻이에요. 교차로를 짚으려면 at the light를 덧붙여요."
+        },
+        {
+          "id": "d08_s09",
+          "speaker": "B",
+          "en": "Yeah, it's like five minutes away.",
+          "pronunciation": "예, 잇츠 라이크 파이브 미닛써웨이.",
+          "ko": "네, 한 5분이면 가요.",
+          "audio": "audio/day008/d08_s09.mp3",
+          "tip": "거리 대신 몇 분 걸리는지 알려 주는 경우가 많아요. 여기서 like는 ‘한, 대략’이라는 말이에요."
+        },
+        {
+          "id": "d08_s10",
+          "speaker": "A",
+          "en": "Could you drop me off right here?",
+          "pronunciation": "쿠쥬 드랍 미 아프 라잇 히어?",
+          "ko": "바로 여기서 내려 주실래요?",
+          "audio": "audio/day008/d08_s10.mp3",
+          "tip": "drop me off는 차에서 내려 준다는 말이에요. right here로 장소를 콕 집을 수 있어요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d08_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "지하철역에 어떻게 가요?",
+            "쭉 가서 왼쪽으로 도세요.",
+            "네, 한 5분이면 가요.",
+            "바로 여기서 내려 주실래요?"
+          ],
+          "answer": "지하철역에 어떻게 가요?"
+        },
+        {
+          "type": "choice",
+          "listen": "d08_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "Just go straight and take a left.",
+            "Yeah, it's like five minutes away.",
+            "Could you drop me off right here?",
+            "How do I get to the subway?"
+          ],
+          "answer": "Just go straight and take a left."
+        },
+        {
+          "type": "choice",
+          "prompt": "네, 한 5분이면 가요.",
+          "options": [
+            "Yeah, it's like five minutes away.",
+            "Could you drop me off right here?",
+            "How do I get to the subway?",
+            "Just go straight and take a left."
+          ],
+          "answer": "Yeah, it's like five minutes away."
+        },
+        {
+          "type": "order",
+          "prompt": "쭉 가서 왼쪽으로 도세요.",
+          "options": [
+            "Just",
+            "and",
+            "straight",
+            "a",
+            "left.",
+            "go",
+            "take"
+          ],
+          "answer": [
+            "Just",
+            "go",
+            "straight",
+            "and",
+            "take",
+            "a",
+            "left."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "네, 한 5분이면 가요.",
+          "options": [
+            "Yeah,",
+            "five",
+            "like",
+            "away.",
+            "it's",
+            "minutes"
+          ],
+          "answer": [
+            "Yeah,",
+            "it's",
+            "like",
+            "five",
+            "minutes",
+            "away."
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "title": "놀람과 공감을 표현하기",
+      "category": "공감·리액션",
+      "teaser": "\"No way! Are you serious?\" 놀란 소식, 고생담, 성취, 미정인 계획에 반응하기",
+      "ready": true,
+      "theme": "원어민 리액션 & 공감하기",
+      "subtitle": "놀란 소식, 고생담, 성취, 미정인 계획에 반응하기",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d09_s01",
+          "speaker": "A",
+          "en": "No way! Are you serious?",
+          "pronunciation": "노 웨이! 얼 유 씨리어스?",
+          "ko": "말도 안 돼! 진짜야?",
+          "audio": "audio/day009/d09_s01.mp3"
+        },
+        {
+          "id": "d09_s02",
+          "speaker": "B",
+          "en": "That makes total sense.",
+          "pronunciation": "댓 메익스 토울 쎈스.",
+          "ko": "완전 이해돼.",
+          "audio": "audio/day009/d09_s02.mp3"
+        },
+        {
+          "id": "d09_s03",
+          "speaker": "A",
+          "en": "Tell me about it. Been there.",
+          "pronunciation": "텔 미 어바우리트. 빈 데어.",
+          "ko": "그러게. 나도 겪어 봤어.",
+          "audio": "audio/day009/d09_s03.mp3"
+        },
+        {
+          "id": "d09_s04",
+          "speaker": "B",
+          "en": "Wait, what? That's insane!",
+          "pronunciation": "웨잇, 왓? 댓씬쎄인!",
+          "ko": "잠깐, 뭐라고? 진짜 대박이다!",
+          "audio": "audio/day009/d09_s04.mp3"
+        },
+        {
+          "id": "d09_s05",
+          "speaker": "A",
+          "en": "Good for you! You totally earned it.",
+          "pronunciation": "굿 퍼 유! 유 토울리 언딧.",
+          "ko": "잘됐다! 네가 그만큼 노력했잖아.",
+          "audio": "audio/day009/d09_s05.mp3"
+        },
+        {
+          "id": "d09_s06",
+          "speaker": "B",
+          "en": "Fair enough. Let's play it by ear.",
+          "pronunciation": "페어리너프. 렛츠 플레이잇 바이 이어.",
+          "ko": "그럴 수 있지. 상황 봐서 정하자.",
+          "audio": "audio/day009/d09_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d09_s07",
+          "speaker": "A",
+          "en": "No way! Are you serious?",
+          "pronunciation": "노 웨이! 얼 유 씨리어스?",
+          "ko": "말도 안 돼! 진짜야?",
+          "audio": "audio/day009/d09_s07.mp3",
+          "tip": "놀라서 ‘진짜?’라고 할 때 쓰는 No way!예요. 억양에 따라 강한 거절로도 쓰여요."
+        },
+        {
+          "id": "d09_s08",
+          "speaker": "A",
+          "en": "Tell me about it.",
+          "pronunciation": "텔 미 어바우리트.",
+          "ko": "그러게.",
+          "audio": "audio/day009/d09_s08.mp3",
+          "tip": "Tell me about it은 상대의 고생담에 맞장구칠 때 자연스러워요. Been there는 나도 겪어 봤다는 뜻이에요."
+        },
+        {
+          "id": "d09_s09",
+          "speaker": "A",
+          "en": "You totally earned it.",
+          "pronunciation": "유 토울리 언딧.",
+          "ko": "네가 그만큼 노력했잖아.",
+          "audio": "audio/day009/d09_s09.mp3",
+          "tip": "상대가 노력해서 이룬 결과를 축하할 때 밝은 톤으로 말해 보세요."
+        },
+        {
+          "id": "d09_s10",
+          "speaker": "B",
+          "en": "Let's play it by ear.",
+          "pronunciation": "렛츠 플레이잇 바이 이어.",
+          "ko": "상황 봐서 정하자.",
+          "audio": "audio/day009/d09_s10.mp3",
+          "tip": "일정이나 날씨가 불확실할 때 지금 확정하지 않고 상황을 보고 정하자는 말이에요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d09_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "그러게.",
+            "네가 그만큼 노력했잖아.",
+            "상황 봐서 정하자.",
+            "말도 안 돼! 진짜야?"
+          ],
+          "answer": "말도 안 돼! 진짜야?"
+        },
+        {
+          "type": "choice",
+          "listen": "d09_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "You totally earned it.",
+            "Let's play it by ear.",
+            "No way! Are you serious?",
+            "Tell me about it."
+          ],
+          "answer": "Tell me about it."
+        },
+        {
+          "type": "choice",
+          "prompt": "네가 그만큼 노력했잖아.",
+          "options": [
+            "Let's play it by ear.",
+            "No way! Are you serious?",
+            "Tell me about it.",
+            "You totally earned it."
+          ],
+          "answer": "You totally earned it."
+        },
+        {
+          "type": "order",
+          "prompt": "상황 봐서 정하자.",
+          "options": [
+            "Let's",
+            "it",
+            "play",
+            "ear.",
+            "by"
+          ],
+          "answer": [
+            "Let's",
+            "play",
+            "it",
+            "by",
+            "ear."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "네가 그만큼 노력했잖아.",
+          "options": [
+            "it.",
+            "earned",
+            "You",
+            "totally"
+          ],
+          "answer": [
+            "You",
+            "totally",
+            "earned",
+            "it."
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "title": "업무 연락과 하루 마무리",
+      "category": "직장·미팅",
+      "teaser": "\"Just a heads-up, I'm running ten minutes late.\" 지각 알림, 점심 뒤 확인, 업무 응답과 마무리",
+      "ready": true,
+      "theme": "직장·일상 실전 커뮤니케이션",
+      "subtitle": "지각 알림, 점심 뒤 확인, 업무 응답과 마무리",
+      "characters": {
+        "A": {
+          "id": "A",
+          "name": "보어",
+          "role": "멧돼지",
+          "avatar": "assets/boar.jpg",
+          "ttsSpeaker": "Ryan",
+          "ttsInstruct": "Speak in relaxed, warm conversational American English, with natural linking and an everyday pace."
+        },
+        "B": {
+          "id": "B",
+          "name": "레드",
+          "role": "레서판다",
+          "avatar": "assets/redpanda.jpg",
+          "ttsSpeaker": "Serena",
+          "ttsInstruct": "Speak in friendly, expressive conversational American English, with natural reductions and an everyday pace."
+        }
+      },
+      "dialogue": [
+        {
+          "id": "d10_s01",
+          "speaker": "A",
+          "en": "Just a heads-up, I'm running ten minutes late.",
+          "pronunciation": "저스터 헤즈업, 암 러닝 텐 미닛츠 레잇.",
+          "ko": "미리 알려드려요. 10분쯤 늦을 것 같아요.",
+          "audio": "audio/day010/d10_s01.mp3"
+        },
+        {
+          "id": "d10_s02",
+          "speaker": "B",
+          "en": "No rush! Let me know when you're here.",
+          "pronunciation": "노 러쉬! 렘미 노우 웬 유어 히어.",
+          "ko": "급하지 않아요! 도착하면 알려 주세요.",
+          "audio": "audio/day010/d10_s02.mp3"
+        },
+        {
+          "id": "d10_s03",
+          "speaker": "B",
+          "en": "Let's touch base after lunch.",
+          "pronunciation": "렛츠 터치 베이새프터 런치.",
+          "ko": "점심 먹고 잠깐 얘기해요.",
+          "audio": "audio/day010/d10_s03.mp3"
+        },
+        {
+          "id": "d10_s04",
+          "speaker": "A",
+          "en": "I'm on it. I'll get back to you.",
+          "pronunciation": "아마닛. 알 겟 백 터 유.",
+          "ko": "제가 할게요. 확인하고 다시 말씀드릴게요.",
+          "audio": "audio/day010/d10_s04.mp3"
+        },
+        {
+          "id": "d10_s05",
+          "speaker": "A",
+          "en": "Does that work for you?",
+          "pronunciation": "더즈 댓 워크 퍼 유?",
+          "ko": "그렇게 해도 괜찮아요?",
+          "audio": "audio/day010/d10_s05.mp3"
+        },
+        {
+          "id": "d10_s06",
+          "speaker": "B",
+          "en": "Sounds good. Let's call it a day!",
+          "pronunciation": "사운즈 굿. 렛츠 칼러러 데이!",
+          "ko": "좋아요. 오늘은 이쯤에서 마무리하죠!",
+          "audio": "audio/day010/d10_s06.mp3"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "d10_s07",
+          "speaker": "A",
+          "en": "Just a heads-up, I'm running ten minutes late.",
+          "pronunciation": "저스터 헤즈업, 암 러닝 텐 미닛츠 레잇.",
+          "ko": "미리 알려드려요. 10분쯤 늦을 것 같아요.",
+          "audio": "audio/day010/d10_s07.mp3",
+          "tip": "heads-up은 짧은 사전 알림이에요. running ten minutes late로 예상 지각 시간을 알려 줘요."
+        },
+        {
+          "id": "d10_s08",
+          "speaker": "B",
+          "en": "Let's touch base after lunch.",
+          "pronunciation": "렛츠 터치 베이새프터 런치.",
+          "ko": "점심 먹고 잠깐 얘기해요.",
+          "audio": "audio/day010/d10_s08.mp3",
+          "tip": "touch base는 짧게 연락해 진행 상황을 맞춰 보는 거예요. 시간을 덧붙이면 바로 약속을 잡을 수 있어요."
+        },
+        {
+          "id": "d10_s09",
+          "speaker": "A",
+          "en": "I'm on it. I'll get back to you.",
+          "pronunciation": "아마닛. 알 겟 백 터 유.",
+          "ko": "제가 할게요. 확인하고 다시 말씀드릴게요.",
+          "audio": "audio/day010/d10_s09.mp3",
+          "tip": "I'm on it으로 내가 맡겠다고 답하고 I'll get back to you로 나중에 답을 주겠다고 알려 줘요."
+        },
+        {
+          "id": "d10_s10",
+          "speaker": "B",
+          "en": "Let's call it a day!",
+          "pronunciation": "렛츠 칼러러 데이!",
+          "ko": "오늘은 이쯤에서 마무리하죠!",
+          "audio": "audio/day010/d10_s10.mp3",
+          "tip": "하던 일을 오늘은 여기까지만 하자고 할 때 써요. 업무뿐 아니라 같이 하던 작업에도 쓸 수 있어요."
+        }
+      ],
+      "passRule": {
+        "minListened": 10,
+        "minQuizCorrect": 4,
+        "quizCount": 5
+      },
+      "quiz": [
+        {
+          "type": "choice",
+          "listen": "d10_s07",
+          "prompt": "들리는 문장의 한국어 뜻을 고르세요.",
+          "options": [
+            "제가 할게요. 확인하고 다시 말씀드릴게요.",
+            "오늘은 이쯤에서 마무리하죠!",
+            "미리 알려드려요. 10분쯤 늦을 것 같아요.",
+            "점심 먹고 잠깐 얘기해요."
+          ],
+          "answer": "미리 알려드려요. 10분쯤 늦을 것 같아요."
+        },
+        {
+          "type": "choice",
+          "listen": "d10_s08",
+          "prompt": "들리는 영어 문장을 고르세요.",
+          "options": [
+            "Let's call it a day!",
+            "Just a heads-up, I'm running ten minutes late.",
+            "Let's touch base after lunch.",
+            "I'm on it. I'll get back to you."
+          ],
+          "answer": "Let's touch base after lunch."
+        },
+        {
+          "type": "choice",
+          "prompt": "제가 할게요. 확인하고 다시 말씀드릴게요.",
+          "options": [
+            "Just a heads-up, I'm running ten minutes late.",
+            "Let's touch base after lunch.",
+            "I'm on it. I'll get back to you.",
+            "Let's call it a day!"
+          ],
+          "answer": "I'm on it. I'll get back to you."
+        },
+        {
+          "type": "order",
+          "prompt": "오늘은 이쯤에서 마무리하죠!",
+          "options": [
+            "a",
+            "call",
+            "day!",
+            "it",
+            "Let's"
+          ],
+          "answer": [
+            "Let's",
+            "call",
+            "it",
+            "a",
+            "day!"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "점심 먹고 잠깐 얘기해요.",
+          "options": [
+            "base",
+            "touch",
+            "after",
+            "lunch.",
+            "Let's"
+          ],
+          "answer": [
+            "Let's",
+            "touch",
+            "base",
+            "after",
+            "lunch."
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "줄 서며 말 걸기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Is this the end of the line?\" 줄 끝인지 확인하며 자연스럽게 말 걸기",
+      "ready": false
+    },
+    {
+      "day": 12,
+      "title": "동네 단골인지 묻기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Do you come here a lot?\" 자주 오는 곳인지 가볍게 묻기",
+      "ready": false
+    },
+    {
+      "day": 13,
+      "title": "주말 얘기로 대화 열기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Do anything fun this weekend?\" 주말에 재밌는 일 있었는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 14,
+      "title": "파티에서 아는 사람 찾기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"How do you know Alex?\" 파티에서 주최자와 어떻게 아는 사이인지 묻기",
+      "ready": false
+    },
+    {
+      "day": 15,
+      "title": "새 이웃과 첫인사",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Did you just move in?\" 새로 이사 온 이웃에게 인사하기",
+      "ready": false
+    },
+    {
+      "day": 16,
+      "title": "옷 칭찬으로 말 붙이기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"I love your jacket. Where'd you get it?\" 재킷을 칭찬하고 어디서 샀는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 17,
+      "title": "아는 얼굴인지 확인하기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Have we met before?\" 어디선가 본 사람에게 만난 적 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 18,
+      "title": "동네 맛집 추천 받기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Any good spots around here?\" 이 근처에 괜찮은 곳이 있는지 물어보기",
+      "ready": false
+    },
+    {
+      "day": 19,
+      "title": "한파로 대화 시작하기",
+      "category": "첫 만남·스몰토크",
+      "teaser": "\"Can you believe how cold it is?\" 갑자기 추워진 날 날씨로 말문 열기",
+      "ready": false
+    },
+    {
+      "day": 20,
+      "title": "브런치 대기 시간 묻기",
+      "category": "카페·식당",
+      "teaser": "\"How long's the wait for two?\" 두 명이 얼마나 기다려야 하는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 21,
+      "title": "못 먹는 재료 확인하기",
+      "category": "카페·식당",
+      "teaser": "\"Does this have peanuts in it?\" 음식에 땅콩이 들어 있는지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 22,
+      "title": "메뉴 재료 바꾸기",
+      "category": "카페·식당",
+      "teaser": "\"Can I swap the fries for a salad?\" 감자튀김 대신 샐러드로 바꿔 달라고 하기",
+      "ready": false
+    },
+    {
+      "day": 23,
+      "title": "남은 음식 포장하기",
+      "category": "카페·식당",
+      "teaser": "\"Could I get a box for this?\" 먹고 남은 음식을 담을 포장 용기 부탁하기",
+      "ready": false
+    },
+    {
+      "day": 24,
+      "title": "주문이 바뀌었을 때",
+      "category": "카페·식당",
+      "teaser": "\"I think this one's for another table.\" 다른 테이블 음식이 온 것 같다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 25,
+      "title": "음료 리필 부탁하기",
+      "category": "카페·식당",
+      "teaser": "\"Could I get a refill when you get a chance?\" 서버가 여유 있을 때 리필 부탁하기",
+      "ready": false
+    },
+    {
+      "day": 26,
+      "title": "계산서를 따로 받기",
+      "category": "카페·식당",
+      "teaser": "\"Could we do separate checks?\" 각자 주문한 음식의 계산서를 따로 받기",
+      "ready": false
+    },
+    {
+      "day": 27,
+      "title": "빵집에서 품절 확인하기",
+      "category": "카페·식당",
+      "teaser": "\"Are you out of the almond croissants?\" 아몬드 크루아상이 다 팔렸는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 28,
+      "title": "배달 기사에게 위치 알리기",
+      "category": "카페·식당",
+      "teaser": "\"Could you leave it by the side door?\" 배달 음식을 옆문에 두고 가 달라고 하기",
+      "ready": false
+    },
+    {
+      "day": 29,
+      "title": "약속 한 시간 미루기",
+      "category": "약속·일상",
+      "teaser": "\"Could we push it back an hour?\" 약속을 한 시간 뒤로 옮길 수 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 30,
+      "title": "당일 약속 확인하기",
+      "category": "약속·일상",
+      "teaser": "\"Are we still on for tonight?\" 오늘 저녁에 예정대로 만나는지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 31,
+      "title": "모임에 친구 데려가기",
+      "category": "약속·일상",
+      "teaser": "\"Cool if I bring a friend?\" 모임에 친구 한 명 데려가도 되는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 32,
+      "title": "만날 장소 찝어 주기",
+      "category": "약속·일상",
+      "teaser": "\"I'll be out front by the entrance.\" 건물 앞 입구에서 기다리겠다고 알려 주기",
+      "ready": false
+    },
+    {
+      "day": 33,
+      "title": "갑자기 못 갈 때",
+      "category": "약속·일상",
+      "teaser": "\"Something came up. Can we take a rain check?\" 일이 생겨 다음에 만나자고 말하기",
+      "ready": false
+    },
+    {
+      "day": 34,
+      "title": "일정 확인하고 답하기",
+      "category": "약속·일상",
+      "teaser": "\"Let me check my calendar and get back to you.\" 일정을 보고 연락하겠다고 답하기",
+      "ready": false
+    },
+    {
+      "day": 35,
+      "title": "잠깐 들렀다 가기",
+      "category": "약속·일상",
+      "teaser": "\"I can swing by for a bit.\" 잠깐 들를 수 있다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 36,
+      "title": "택배 대신 받아 주기",
+      "category": "약속·일상",
+      "teaser": "\"Can you grab my package if it shows up?\" 택배가 오면 받아 달라고 부탁하기",
+      "ready": false
+    },
+    {
+      "day": 37,
+      "title": "세탁기 차례 확인하기",
+      "category": "약속·일상",
+      "teaser": "\"Are you still using this washer?\" 공용 세탁기를 아직 쓰는 중인지 묻기",
+      "ready": false
+    },
+    {
+      "day": 38,
+      "title": "영수증으로 환불받기",
+      "category": "쇼핑·이동",
+      "teaser": "\"I'd like to return this. I have the receipt.\" 영수증을 보여 주며 환불 요청하기",
+      "ready": false
+    },
+    {
+      "day": 39,
+      "title": "교환 가능한 날짜 묻기",
+      "category": "쇼핑·이동",
+      "teaser": "\"How long do I have to exchange it?\" 구매한 물건을 언제까지 교환할 수 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 40,
+      "title": "다른 색상 재고 확인하기",
+      "category": "쇼핑·이동",
+      "teaser": "\"Do you have any more in black?\" 검은색 재고가 더 있는지 물어보기",
+      "ready": false
+    },
+    {
+      "day": 41,
+      "title": "셀프 계산대 도움 받기",
+      "category": "쇼핑·이동",
+      "teaser": "\"It keeps saying there's an item in the bagging area.\" 셀프 계산대 오류 메시지를 직원에게 전하기",
+      "ready": false
+    },
+    {
+      "day": 42,
+      "title": "버스 노선 확인하기",
+      "category": "쇼핑·이동",
+      "teaser": "\"Does this bus go downtown?\" 이 버스가 도심으로 가는지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 43,
+      "title": "지하철 환승역 찾기",
+      "category": "쇼핑·이동",
+      "teaser": "\"Where do I switch to the blue line?\" 블루 라인으로 어디서 갈아타는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 44,
+      "title": "운전 중 차선 알려 주기",
+      "category": "쇼핑·이동",
+      "teaser": "\"You'll wanna get in the right lane.\" 운전하는 사람에게 오른쪽 차선으로 옮기라고 말하기",
+      "ready": false
+    },
+    {
+      "day": 45,
+      "title": "주차 요금 확인하기",
+      "category": "쇼핑·이동",
+      "teaser": "\"Do I pay here or at the exit?\" 주차 요금을 지금 내는지 출구에서 내는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 46,
+      "title": "중고 거래 수령 잡기",
+      "category": "쇼핑·이동",
+      "teaser": "\"Could I pick it up after work?\" 중고 물건을 퇴근 후에 받으러 가도 되는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 47,
+      "title": "속상한 친구 위로하기",
+      "category": "공감·리액션",
+      "teaser": "\"Ugh, that really sucks.\" 좋지 않은 일을 겪은 친구에게 공감하기",
+      "ready": false
+    },
+    {
+      "day": 48,
+      "title": "답답한 얘기 들어주기",
+      "category": "공감·리액션",
+      "teaser": "\"Do you wanna vent for a minute?\" 친구가 속상한 얘기를 털어놓을 수 있게 물어보기",
+      "ready": false
+    },
+    {
+      "day": 49,
+      "title": "큰일 끝낸 친구에게 한마디",
+      "category": "공감·리액션",
+      "teaser": "\"What a relief, huh?\" 걱정하던 일이 끝났을 때 안도감 나누기",
+      "ready": false
+    },
+    {
+      "day": 50,
+      "title": "부담 덜어 주기",
+      "category": "공감·리액션",
+      "teaser": "\"Hey, no pressure. Take your time.\" 부담 갖지 말고 천천히 하라고 말하기",
+      "ready": false
+    },
+    {
+      "day": 51,
+      "title": "뒤늦게 농담 알아듣기",
+      "category": "공감·리액션",
+      "teaser": "\"Oh, I get it now.\" 늦게 이해한 농담에 이제 알겠다고 반응하기",
+      "ready": false
+    },
+    {
+      "day": 52,
+      "title": "민망한 실수 받아 주기",
+      "category": "공감·리액션",
+      "teaser": "\"It happens to the best of us.\" 누구나 그럴 수 있다고 다독이기",
+      "ready": false
+    },
+    {
+      "day": 53,
+      "title": "반가운 소식에 들뜨기",
+      "category": "공감·리액션",
+      "teaser": "\"That's huge! I'm so happy for you.\" 큰 소식에 함께 기뻐하기",
+      "ready": false
+    },
+    {
+      "day": 54,
+      "title": "황당한 우연에 맞장구치기",
+      "category": "공감·리액션",
+      "teaser": "\"What are the odds?\" 우연히 같은 일이 생겨 놀랐을 때 반응하기",
+      "ready": false
+    },
+    {
+      "day": 55,
+      "title": "힘든 날 공감해 주기",
+      "category": "공감·리액션",
+      "teaser": "\"Yeah, I'd be wiped too.\" 그 상황이라면 나도 녹초가 됐을 거라고 말하기",
+      "ready": false
+    },
+    {
+      "day": 56,
+      "title": "회의 시작 전 음성 확인",
+      "category": "직장·미팅",
+      "teaser": "\"Can you hear me okay?\" 화상 회의에서 내 목소리가 잘 들리는지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 57,
+      "title": "화면 공유 바로잡기",
+      "category": "직장·미팅",
+      "teaser": "\"I think you're sharing the wrong tab.\" 상대가 다른 탭을 공유하고 있다고 알려 주기",
+      "ready": false
+    },
+    {
+      "day": 58,
+      "title": "업무 진행 상황 묻기",
+      "category": "직장·미팅",
+      "teaser": "\"How's the draft coming along?\" 작업 중인 초안이 어디까지 됐는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 59,
+      "title": "기한 우선순위 확인",
+      "category": "직장·미팅",
+      "teaser": "\"Which one do you need first?\" 여러 요청 중 어떤 게 먼저 필요한지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 60,
+      "title": "회의에서 잠깐 끼어들기",
+      "category": "직장·미팅",
+      "teaser": "\"Can I jump in real quick?\" 회의 중 한마디 보태도 되는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 61,
+      "title": "모호한 피드백 구체화",
+      "category": "직장·미팅",
+      "teaser": "\"Could you give me an example of what you mean?\" 어떤 뜻인지 예를 들어 달라고 부탁하기",
+      "ready": false
+    },
+    {
+      "day": 62,
+      "title": "메일 첨부 누락 알리기",
+      "category": "직장·미팅",
+      "teaser": "\"Looks like the attachment didn't come through.\" 메일에 첨부 파일이 빠졌다고 부드럽게 알리기",
+      "ready": false
+    },
+    {
+      "day": 63,
+      "title": "교대 근무 부탁하기",
+      "category": "직장·미팅",
+      "teaser": "\"Any chance you could cover my shift Friday?\" 금요일 근무를 대신해 줄 수 있는지 부탁하기",
+      "ready": false
+    },
+    {
+      "day": 64,
+      "title": "할 일을 짧게 정리하기",
+      "category": "직장·미팅",
+      "teaser": "\"I'll send a quick recap with next steps.\" 회의 요약과 다음 할 일을 보내겠다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 65,
+      "title": "기내 수하물 크기 확인",
+      "category": "여행·공항",
+      "teaser": "\"Is this small enough to carry on?\" 이 가방을 기내에 들고 탈 수 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 66,
+      "title": "통로 좌석으로 바꾸기",
+      "category": "여행·공항",
+      "teaser": "\"Could I switch to an aisle seat?\" 통로 쪽 좌석으로 바꿀 수 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 67,
+      "title": "보안 검색 준비하기",
+      "category": "여행·공항",
+      "teaser": "\"Do I need to take my laptop out?\" 검색대에서 노트북을 꺼내야 하는지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 68,
+      "title": "탑승구 변경 확인",
+      "category": "여행·공항",
+      "teaser": "\"Did they change the gate for our flight?\" 우리 항공편 탑승구가 바뀌었는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 69,
+      "title": "환승 시간이 빠듯할 때",
+      "category": "여행·공항",
+      "teaser": "\"Am I gonna make my connection?\" 환승편을 제시간에 탈 수 있을지 묻기",
+      "ready": false
+    },
+    {
+      "day": 70,
+      "title": "기내 선반 자리 찾기",
+      "category": "여행·공항",
+      "teaser": "\"Is there room for one more bag up there?\" 머리 위 선반에 가방 하나 더 넣을 공간이 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 71,
+      "title": "입국 심사에서 일정 말하기",
+      "category": "여행·공항",
+      "teaser": "\"I'm here for a week to visit a friend.\" 친구를 만나러 일주일 왔다고 답하기",
+      "ready": false
+    },
+    {
+      "day": 72,
+      "title": "수하물 분실 접수",
+      "category": "여행·공항",
+      "teaser": "\"My bag never came out on the carousel.\" 수하물 벨트에서 내 가방이 나오지 않았다고 알리기",
+      "ready": false
+    },
+    {
+      "day": 73,
+      "title": "렌터카 반납 절차 묻기",
+      "category": "여행·공항",
+      "teaser": "\"Do I need to fill up before I bring it back?\" 렌터카 반납 전 주유가 필요한지 묻기",
+      "ready": false
+    },
+    {
+      "day": 74,
+      "title": "체크인 전에 짐 맡기기",
+      "category": "호텔·트러블",
+      "teaser": "\"Could you hold our bags until check-in?\" 체크인할 때까지 짐을 맡아 달라고 부탁하기",
+      "ready": false
+    },
+    {
+      "day": 75,
+      "title": "조용한 객실 요청하기",
+      "category": "호텔·트러블",
+      "teaser": "\"Do you have anything away from the elevator?\" 엘리베이터에서 떨어진 방이 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 76,
+      "title": "객실 와이파이 연결하기",
+      "category": "호텔·트러블",
+      "teaser": "\"Is there a password for the Wi-Fi?\" 호텔 와이파이 비밀번호가 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 77,
+      "title": "수건 추가로 받기",
+      "category": "호텔·트러블",
+      "teaser": "\"Could you send up a couple of extra towels?\" 수건 두어 장을 객실로 보내 달라고 하기",
+      "ready": false
+    },
+    {
+      "day": 78,
+      "title": "샤워 온수 문제 알리기",
+      "category": "호텔·트러블",
+      "teaser": "\"The shower isn't getting hot.\" 샤워할 때 따뜻한 물이 안 나온다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 79,
+      "title": "밤중 소음 해결하기",
+      "category": "호텔·트러블",
+      "teaser": "\"There's a lot of noise coming from the room next door.\" 옆방 소음이 심하다고 프런트에 알리기",
+      "ready": false
+    },
+    {
+      "day": 80,
+      "title": "객실 카드 다시 받기",
+      "category": "호텔·트러블",
+      "teaser": "\"My key card stopped working.\" 카드 키가 작동하지 않는다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 81,
+      "title": "체크아웃 연장하기",
+      "category": "호텔·트러블",
+      "teaser": "\"Is late checkout available tomorrow?\" 내일 체크아웃을 늦출 수 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 82,
+      "title": "청구서 금액 확인하기",
+      "category": "호텔·트러블",
+      "teaser": "\"What's this extra charge for?\" 청구서에 추가된 비용이 무엇인지 묻기",
+      "ready": false
+    },
+    {
+      "day": 83,
+      "title": "운동 기구 번갈아 쓰기",
+      "category": "취미·친구",
+      "teaser": "\"Mind if I work in between sets?\" 헬스장에서 세트 사이에 기구를 함께 써도 되는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 84,
+      "title": "러닝 모임 첫 참여",
+      "category": "취미·친구",
+      "teaser": "\"Is this the group that meets here on Sundays?\" 일요일마다 여기서 모이는 러닝 모임인지 확인하기",
+      "ready": false
+    },
+    {
+      "day": 85,
+      "title": "초보자 수업 알아보기",
+      "category": "취미·친구",
+      "teaser": "\"Is it okay if I've never done this before?\" 한 번도 해 본 적 없어도 수업에 참여할 수 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 86,
+      "title": "영화 결말 안 듣기",
+      "category": "취미·친구",
+      "teaser": "\"No spoilers. I haven't seen it yet.\" 아직 영화를 안 봤으니 결말은 말하지 말라고 하기",
+      "ready": false
+    },
+    {
+      "day": 87,
+      "title": "볼 만한 드라마 찾기",
+      "category": "취미·친구",
+      "teaser": "\"What are you watching these days?\" 요즘 즐겨 보는 드라마나 시리즈가 있는지 묻기",
+      "ready": false
+    },
+    {
+      "day": 88,
+      "title": "게임 규칙부터 배우기",
+      "category": "취미·친구",
+      "teaser": "\"Can you walk me through the rules?\" 보드게임 규칙을 차근차근 알려 달라고 하기",
+      "ready": false
+    },
+    {
+      "day": 89,
+      "title": "포틀럭에 메뉴 정하기",
+      "category": "취미·친구",
+      "teaser": "\"What should I bring to the potluck?\" 음식을 가져오는 모임에 뭘 가져갈지 묻기",
+      "ready": false
+    },
+    {
+      "day": 90,
+      "title": "콘서트 티켓 같이 구하기",
+      "category": "취미·친구",
+      "teaser": "\"Wanna try to get tickets when they drop?\" 티켓이 풀릴 때 같이 예매해 보자고 제안하기",
+      "ready": false
+    },
+    {
+      "day": 91,
+      "title": "플레이리스트 공유 부탁",
+      "category": "취미·친구",
+      "teaser": "\"Can you send me that playlist?\" 방금 들은 플레이리스트를 보내 달라고 하기",
+      "ready": false
+    },
+    {
+      "day": 92,
+      "title": "부드럽게 다른 의견 내기",
+      "category": "감정·의견",
+      "teaser": "\"I see where you're coming from. I just see it differently.\" 상대 생각을 인정하면서 내 의견을 전하기",
+      "ready": false
+    },
+    {
+      "day": 93,
+      "title": "아직 마음 못 정했을 때",
+      "category": "감정·의견",
+      "teaser": "\"I'm still on the fence about it.\" 아직 어느 쪽으로 할지 고민 중이라고 말하기",
+      "ready": false
+    },
+    {
+      "day": 94,
+      "title": "결정한 이유 말하기",
+      "category": "감정·의견",
+      "teaser": "\"It just felt like the right call.\" 그게 맞는 결정처럼 느껴졌다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 95,
+      "title": "부담되는 요청에 선 긋기",
+      "category": "감정·의견",
+      "teaser": "\"I don't think I can take that on right now.\" 지금 그 일을 더 맡기 어렵다고 말하기",
+      "ready": false
+    },
+    {
+      "day": 96,
+      "title": "말이 세게 나갔을 때",
+      "category": "감정·의견",
+      "teaser": "\"That came out harsher than I meant it to.\" 의도보다 말이 세게 나왔다고 바로잡기",
+      "ready": false
+    },
+    {
+      "day": 97,
+      "title": "혼자 쉴 시간 요청하기",
+      "category": "감정·의견",
+      "teaser": "\"I just need a little time to myself.\" 잠깐 혼자만의 시간이 필요하다고 전하기",
+      "ready": false
+    },
+    {
+      "day": 98,
+      "title": "아쉬운 기대 표현하기",
+      "category": "감정·의견",
+      "teaser": "\"I was kinda hoping we could stay longer.\" 조금 더 오래 있고 싶었다는 아쉬움 전하기",
+      "ready": false
+    },
+    {
+      "day": 99,
+      "title": "기분 상한 이유 얘기하기",
+      "category": "감정·의견",
+      "teaser": "\"It kinda bothered me when you said that.\" 그 말을 들었을 때 좀 마음에 걸렸다고 전하기",
+      "ready": false
+    },
+    {
+      "day": 100,
+      "title": "상대 의견 먼저 듣기",
+      "category": "감정·의견",
+      "teaser": "\"I'm curious what you think about it.\" 그 일에 대해 상대 생각이 궁금하다고 말하기",
+      "ready": false
+    }
   ]
 }
